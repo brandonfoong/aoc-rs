@@ -12,3 +12,11 @@ path = "src/2015/day01/silver.rs"
 [[bin]]
 name = "aoc-2015-day01-gold"
 path = "src/2015/day01/gold.rs"
+
+[[bin]]
+name = "aoc-2015-day02-silver"
+path = "src/2015/day02/silver.rs"
+
+[[bin]]
+name = "aoc-2015-day02-gold"
+path = "src/2015/day02/gold.rs"
