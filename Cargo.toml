@@ -4,3 +4,11 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+
+[[bin]]
+name = "aoc-2015-day01-silver"
+path = "src/2015/day01/silver.rs"
+
+[[bin]]
+name = "aoc-2015-day01-gold"
+path = "src/2015/day01/gold.rs"
