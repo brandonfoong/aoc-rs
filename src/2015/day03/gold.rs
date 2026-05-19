@@ -18,19 +18,22 @@ fn solve(input_filename: &str) -> Result<()> {
     visited.insert((0, 0));
     input.map(|line| {
         let it = line.trim().chars();
-        let robo_it = it.clone();
-        // fold((0, 0), |(curr_x, curr_y), chr| {
-        //     let (next_x, next_y) = match chr {
-        //         '<' => (curr_x - 1, curr_y),
-        //         '>' => (curr_x + 1, curr_y),
-        //         '^' => (curr_x, curr_y + 1),
-        //         'v' => (curr_x, curr_y - 1),
-        //         _ => unreachable!(),
-        //     };
-        //     visited.insert((next_x, next_y));
-        //     (next_x, next_y)
-        // });
-        // println!("{}", visited.len());
+        let mut robo_it = it.clone();
+        robo_it.next();
+        let mut visit = |(curr_x, curr_y), chr| {
+            let (next_x, next_y) = match chr {
+                '<' => (curr_x - 1, curr_y),
+                '>' => (curr_x + 1, curr_y),
+                '^' => (curr_x, curr_y + 1),
+                'v' => (curr_x, curr_y - 1),
+                _ => unreachable!(),
+            };
+            visited.insert((next_x, next_y));
+            (next_x, next_y)
+        };
+        it.step_by(2).fold((0, 0), &mut visit);
+        robo_it.step_by(2).fold((0, 0), visit);
+        println!("{}", visited.len());
     })
 }
 
