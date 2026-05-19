@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+md-5 = "0.11"
 
 [[bin]]
 name = "aoc-2015-day01-silver"
@@ -28,3 +29,11 @@ path = "src/2015/day03/silver.rs"
 [[bin]]
 name = "aoc-2015-day03-gold"
 path = "src/2015/day03/gold.rs"
+
+[[bin]]
+name = "aoc-2015-day04-silver"
+path = "src/2015/day04/silver.rs"
+
+[[bin]]
+name = "aoc-2015-day04-gold"
+path = "src/2015/day04/gold.rs"
