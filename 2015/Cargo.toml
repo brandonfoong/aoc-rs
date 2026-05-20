@@ -1,0 +1,47 @@
+[package]
+name = "aoc-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+md-5 = "0.11"
+
+[[bin]]
+name = "day01-silver"
+path = "src/day01/silver.rs"
+
+[[bin]]
+name = "day01-gold"
+path = "src/day01/gold.rs"
+
+[[bin]]
+name = "day02-silver"
+path = "src/day02/silver.rs"
+
+[[bin]]
+name = "day02-gold"
+path = "src/day02/gold.rs"
+
+[[bin]]
+name = "day03-silver"
+path = "src/day03/silver.rs"
+
+[[bin]]
+name = "day03-gold"
+path = "src/day03/gold.rs"
+
+[[bin]]
+name = "day04-silver"
+path = "src/day04/silver.rs"
+
+[[bin]]
+name = "day04-gold"
+path = "src/day04/gold.rs"
+
+[[bin]]
+name = "day05-silver"
+path = "src/day05/silver.rs"
+
+[[bin]]
+name = "day05-gold"
+path = "src/day05/gold.rs"
