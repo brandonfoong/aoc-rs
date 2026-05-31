@@ -61,3 +61,11 @@ path = "src/day07/silver.rs"
 [[bin]]
 name = "day07-gold"
 path = "src/day07/gold.rs"
+
+[[bin]]
+name = "day08-silver"
+path = "src/day08/silver.rs"
+
+[[bin]]
+name = "day08-gold"
+path = "src/day08/gold.rs"
