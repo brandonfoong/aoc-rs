@@ -5,6 +5,7 @@ edition = "2024"
 
 [dependencies]
 md-5 = "0.11"
+nom = "8"
 
 [[bin]]
 name = "day01-silver"
@@ -93,3 +94,11 @@ path = "src/day11/silver.rs"
 [[bin]]
 name = "day11-gold"
 path = "src/day11/gold.rs"
+
+[[bin]]
+name = "day12-silver"
+path = "src/day12/silver.rs"
+
+[[bin]]
+name = "day12-gold"
+path = "src/day12/gold.rs"
